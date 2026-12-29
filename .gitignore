@@ -1,0 +1,14 @@
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+.vite
+
+# Built from the npm packages by scripts/build-vendor.mjs and scripts/build-data.mjs
+src/generated
+
+# Downloaded by scripts/build-backs.mjs
+public/backs
+public/bag
+.vercel
+.env*

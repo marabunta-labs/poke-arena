@@ -1,0 +1,11 @@
+# Poké Arena
+
+> Elige cualquier Pokémon, ataques, nivel y escenario y combate contra la máquina o con amigos, con el móvil como mando. Gratis, sin cuenta ni descargas.
+
+## Pages
+- [Poké Arena: combates Pokémon online gratis en el navegador](https://poke-arena-battles.vercel.app/): build any team, pick trainers and arena, and battle in singles or doubles.
+- [Privacidad y cookies](https://poke-arena-battles.vercel.app/privacy.html): how data is handled.
+
+## About
+- Fan project, not affiliated with Nintendo, Game Freak or The Pokémon Company.
+- [Marabunta Labs](https://marabunta-labs.vercel.app/): the lab that builds Poké Arena and other free tools.
